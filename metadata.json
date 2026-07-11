@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Nc",
+  "description": "Imported from GitHub: nolandex/Nc",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
